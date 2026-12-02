@@ -1,0 +1,12 @@
+services:
+  nifi:
+    image: apache/nifi:1.27.0
+    container_name: nifi-contentflow
+    ports:
+      - "8443:8443"
+    environment:
+      - SINGLE_USER_CREDENTIALS_USERNAME=admin
+      - SINGLE_USER_CREDENTIALS_PASSWORD=ContentFlow2025!
+      - NIFI_WEB_HTTPS_HOST=0.0.0.0
+      - NIFI_WEB_HTTPS_PORT=8443
+    restart: unless-stopped

@@ -1,0 +1,13 @@
+# Variables de entorno y credenciales (NUNCA subir)
+.env
+*.env
+
+# Datos originales del anexo (evita subir archivos pesados)
+datos/
+*.zip
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
